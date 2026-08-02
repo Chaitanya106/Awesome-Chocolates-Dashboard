@@ -99,9 +99,9 @@ This dashboard helps answer business questions such as:
 ## 📷 Dashboard Preview
 
 
-```Dashboard Screenshot : https://github.com/Chaitanya106/Awesome-Chocolates-Dashboard/blob/main/Screenshot%20of%20Dashboard.png
+Dashboard Screenshot : ([https://github.com/Chaitanya106/Awesome-Chocolates-Dashboard/blob/main/Screenshot%20of%20Dashboard.png](https://raw.githubusercontent.com/Chaitanya106/Awesome-Chocolates-Dashboard/main/Screenshot%20of%20Dashboard.png))
 
----
+
 
 ## 📁 Repository Structure
 
